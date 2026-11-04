@@ -1,1 +1,1 @@
-# GIRI-SOORI
+# GIRI
