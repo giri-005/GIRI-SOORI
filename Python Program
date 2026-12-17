@@ -1,0 +1,91 @@
+Q1) reverse string:
+s = "hello"
+result = ""
+for ch in s:    
+    result = ch + result 
+print(result)
+
+
+Q2) check wheather even or add:
+
+def even_or_odd(n):
+    return "Even" if n % 2 == 0 else "Odd"
+  print(even_or_odd(7)) 
+  print(even_or_odd(10))
+
+Q3) find sum of element in the list:
+
+nums =[20,30,40,50]
+total = 0
+for x in nums:
+  total += x
+print(total)
+
+
+Q4) Create a dictionary and access its keys and values:
+
+
+students={"name":"vijay", "age":30, "course":"java", "address":"poes garden"}
+print(student["name"])
+print(list(student.keys()))
+print(list(student.values()))
+for k, v in students.items():
+  print(k,"->",v)
+
+
+Q5) Print a right-angled triangle star pattern:
+
+n=5
+for i in range(1, n+1)
+    print("*" * i)
+
+
+Q6) Weather check a integer is plaindrome:
+
+
+def is_palindrome(s):
+    s = s.lower()
+    return s == "".join(reversed(s))
+print(is_palindrome("131")) 
+print(is_palindrome("123"))
+
+
+Q7) find factorial:
+
+
+num = int(input("Enter a number: "))
+
+fact = 1
+
+for i in range(1, num + 1):
+    fact = fact * i
+
+print("Factorial is:", fact)
+
+
+Q8) Find the largest and smallest elements in a list
+
+
+
+numbers = [10, 25, 5, 40, 15]
+
+largest = max(numbers)
+smallest = min(numbers)
+
+print("Largest element:", largest)
+print("Smallest element:", smallest)
+
+
+Q9)  merge two disctonaries:
+
+
+dict1 = {"name": "Giri", "age": 22}
+dict2 = {"city": "Chennai", "course": "Python"}
+
+dict1.update(dict2)
+
+print("Merged Dictionary:", dict1)
+
+
+
+  
